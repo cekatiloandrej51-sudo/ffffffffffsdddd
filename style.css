@@ -38,3 +38,8 @@ color: cadetblue;
   color: cadetblue;
   font-weight: bold;
 }
+
+
+.gallery img.crop-custom {
+  object-position: center 10%;
+}
