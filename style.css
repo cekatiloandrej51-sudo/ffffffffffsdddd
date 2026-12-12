@@ -17,8 +17,11 @@ color: cadetblue;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
+    width: 100%;
     max-width: 800px;
     margin: 0 auto;
+    box-sizing: border-box;
+    padding: 0 16px;
 }
 
 .gallery img {
@@ -42,4 +45,10 @@ color: cadetblue;
 
 .gallery img.crop-custom {
   object-position: center 10%;
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
 }
